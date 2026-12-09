@@ -30,6 +30,25 @@
     and <a href="https://vamp-plugins.org/sonic-annotator/">Sonic
     Annotator</a>.
 
+<h3>9th December 2026 &mdash; Sonic Visualiser v5.2.2 released</h3>
+<h4>Changes in Sonic Visualiser v5.2.2 since the previous release 5.2.1:</h4>
+<ul><li>Fix hang on exporting certain models as data</li>
+<li>Fix non-responsive format dialogs when opening several CSV files
+   in one go (and add filename to each CSV format dialog)</li>
+<li>Fix failure to open FLAC files without known frame counts</li>
+<li>Fix failure to refresh all panes immediately when resizing the
+   window on Mac</li></ul>
+<h3>27th May 2025 &mdash; Sonic Annotator v1.7 released</h3>
+<h4>Changes in Sonic Annotator 1.7 since the previous release 1.6:</h4>
+<p>Front-end changes:</p>
+<ul><li>Reinstate the ability to read mp3 files without file extensions.
+   This was present (for all file types) up to v1.5. Support for
+   reading mp3s in this way was removed in v1.6 because it caused
+   problems with some other file formats but has now been restored
+   with better checks.</li>
+</ul><p>General updates:</p>
+<ul><li>Update the code to use Qt 6 and the current Sonic Visualiser
+   libraries.</li></ul>
 <h3>21st March 2025 &mdash; Sonic Visualiser v5.2.1 released</h3>
 <h4>Changes in Sonic Visualiser v5.2.1 since the previous release 5.2:</h4>
 <ul><li>Fix hang on exporting an image or SVG during interactive use</li>
@@ -70,7 +89,7 @@
    longer supported</li>
 <li>Add mechanism to ignore plugins on subsequent runs if they fail to
    load, and to review ignored plugins from the preferences dialog</li>
-<li>Add Mel scale to the options for vertical spectrogram scale</li>
+<li>Add mel scale to the options for vertical spectrogram scale</li>
 <li>Add an opaque toggle to the spectrogram; switching it off gives
    spectrograms some transparency, so they can be overlaid over other
    layers, including other spectrograms</li>

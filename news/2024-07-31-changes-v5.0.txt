@@ -8,7 +8,7 @@
  - Add mechanism to ignore plugins on subsequent runs if they fail to
    load, and to review ignored plugins from the preferences dialog
 
- - Add Mel scale to the options for vertical spectrogram scale
+ - Add mel scale to the options for vertical spectrogram scale
 
  - Add an opaque toggle to the spectrogram; switching it off gives
    spectrograms some transparency, so they can be overlaid over other

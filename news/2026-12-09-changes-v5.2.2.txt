@@ -1,0 +1,13 @@
+=== 9th December 2026 &mdash; Sonic Visualiser v5.2.2 released
+
+== Changes in Sonic Visualiser v5.2.2 since the previous release 5.2.1:
+
+ - Fix hang on exporting certain models as data
+
+ - Fix non-responsive format dialogs when opening several CSV files
+   in one go (and add filename to each CSV format dialog)
+
+ - Fix failure to open FLAC files without known frame counts
+
+ - Fix failure to refresh all panes immediately when resizing the
+   window on Mac
